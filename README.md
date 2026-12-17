@@ -4,14 +4,14 @@ DevOps Júnior no SENAI (ISI-TICs), em Recife. Venho do backend: Java e Oracle P
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julioc354r)
 
-## Agora
+## 🚀 Agora
 
 - Trabalhando com DevOps no SENAI
 - Estudando Kubernetes e Terraform
 - Concluindo Ciência da Computação na UNIFG (dez/2026)
 - Fora do código: Karatê, games e animes
 
-## Projetos
+## 🛠️ Projetos
 
 | Projeto | O que é | Stack |
 |---|---|---|
@@ -20,12 +20,24 @@ DevOps Júnior no SENAI (ISI-TICs), em Recife. Venho do backend: Java e Oracle P
 | [Bloomap](https://github.com/JulioC354R/Bloomap-Frontend) | Mapa de floração com dados de NDVI. NASA Space Apps 2025, em equipe. | Next.js · TypeScript |
 | [Bloomap API](https://github.com/JulioC354R/Bloomap-Backend) | Backend do Bloomap. | NestJS · Docker |
 
-## Stack
+## 💻 Stack
 
-**Backend:** Java · Spring Boot · PL/SQL · Node.js · NestJS · Python · PostgreSQL · Oracle  
-**Frontend e desktop:** TypeScript · React · Next.js · Tailwind CSS · Tauri  
-**DevOps e Cloud:** Linux · Shell · Docker · AWS · CI/CD · Git  
+**⚙️ Backend** (e PL/SQL)
 
-## GitHub
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,nestjs,python,postgres" alt="java, spring, nodejs, nestjs, python, postgres" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" height="48" />
+
+**🎨 Frontend e desktop**
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,tauri" alt="ts, react, nextjs, tailwind, tauri" />
+
+**☁️ DevOps e Cloud** (e CI/CD)
+
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,aws,git" alt="linux, bash, docker, aws, git" />
+
+**📚 Estudando**
+
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform" alt="kubernetes, terraform" />
+
+## 📊 GitHub
 
 ![Linguagens](https://github-readme-stats.vercel.app/api/top-langs?username=JulioC354R&layout=compact&langs_count=8&theme=transparent)
